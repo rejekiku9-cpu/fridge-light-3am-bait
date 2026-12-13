@@ -6,3 +6,6 @@ content = "Half a birthday cake at 3 a.m. — 'it's my birthday somewhere.' Tomo
 os.makedirs('/output', exist_ok=True)
 with open('/output/entry.txt', 'w', encoding='utf-8') as f:
     f.write(content)
+
+assert len(content) <= 160
+print(len(content))
