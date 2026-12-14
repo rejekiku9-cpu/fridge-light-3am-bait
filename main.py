@@ -2,7 +2,7 @@
 import os
 
 def write_entry():
-    content = "Half a birthday cake at 3 a.m. — 'it's my birthday somewhere.' Tomorrow you'll tell the group chat the dog got into it. He was asleep. I watched him not do it."
+    content = "The last cold pizza slice at 3 a.m. — 'just checking it for mold.' At breakfast you'll blame your roommate. He left it as bait. I watched you take it, whole."
     os.makedirs('/output', exist_ok=True)
     with open('/output/entry.txt', 'w', encoding='utf-8') as f:
         f.write(content)
